@@ -32,12 +32,21 @@ GeoOrder merupakan sistem pemesanan makanan dan minuman berbasis web yang memanf
 
 ## Menyiapkan Database
 
+File database GeoOrder tersedia pada repository:
+
+[geoorder.sql](geoorder.sql)
+
+Langkah instalasi database:
+
 1. Jalankan Laragon.
 2. Aktifkan Apache dan MySQL.
-3. Buka phpMyAdmin melalui http://localhost/phpmyadmin
-4. Buat database baru dengan nama `geoorder` jika belum tersedia.
-5. Impor file SQL GeoOrder apabila sudah tersedia.
-6. Sesuaikan konfigurasi koneksi database dengan server lokal.
+3. Buka http://localhost/phpmyadmin
+4. Buat database baru dengan nama `geoorder`.
+5. Pilih database `geoorder`.
+6. Klik menu Import.
+7. Pilih file `geoorder.sql`.
+8. Klik Import untuk memasukkan database.
+9. Sesuaikan konfigurasi koneksi PHP dengan MySQL.
 
 Database GeoOrder terdiri dari tujuh tabel:
 
@@ -48,6 +57,10 @@ Database GeoOrder terdiri dari tujuh tabel:
 - pelanggan
 - pesanan
 - warkop
+
+Catatan: Impor database dilakukan pada instalasi baru.
+Jangan mengimpor ulang pada database yang sudah berjalan
+tanpa melakukan backup terlebih dahulu.
 
 ## Menjalankan Website
 
