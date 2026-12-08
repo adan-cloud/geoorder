@@ -1,0 +1,416 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f6f2;
+    color: #29251f;
+}
+
+.navbar {
+    background: #382719;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.navbar span {
+    color: #e5b96c;
+}
+
+.hero {
+    background: #4a3425;
+    color: white;
+    padding: 65px 8%;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #e7ded4;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.container {
+    padding: 40px 8%;
+}
+
+.section-title {
+    margin-bottom: 25px;
+}
+
+.section-title h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.section-title p {
+    color: #777;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    padding-bottom: 20px;
+}
+
+.menu-image {
+    height: 145px;
+    background: #eadfce;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+}
+
+.menu-info {
+    padding: 17px;
+}
+
+.menu-category {
+    color: #9b7042;
+    font-size: 12px;
+    margin-bottom: 9px;
+    text-transform: uppercase;
+}
+
+.menu-info h3 {
+    font-size: 18px;
+    margin-bottom: 9px;
+}
+
+.menu-description {
+    color: #777;
+    font-size: 13px;
+    min-height: 35px;
+    line-height: 1.5;
+}
+
+.menu-bottom {
+    margin-top: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    color: #8b572e;
+    font-weight: bold;
+}
+
+.btn-order {
+    background: #5a3925;
+    color: white;
+    text-decoration: none;
+    padding: 9px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.btn-order:hover {
+    background: #8b572e;
+}
+
+.empty-menu {
+    color: #777;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+}
+
+footer {
+    background: #382719;
+    color: #ddd;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 29px;
+    }
+/* =================================
+   GEOORDER - PROFESSIONAL DESIGN
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f7f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #171717;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #b58b68;
+}
+
+/* HERO */
+
+.hero {
+    background: #2c211b;
+    color: white;
+    padding: 85px 7%;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    max-width: 650px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #ded6cf;
+    max-width: 600px;
+    font-size: 16px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 86%;
+    max-width: 1250px;
+    margin: 60px auto;
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-size: 30px;
+    color: #241b16;
+    margin-bottom: 5px;
+}
+
+.section-title p {
+    color: #777;
+}
+
+/* MENU GRID */
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* MENU CARD */
+
+.menu-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #eee9e4;
+    transition: 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* MENU IMAGE */
+
+.menu-image {
+    height: 190px;
+    background: #e9ded3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+}
+
+/* MENU INFORMATION */
+
+.menu-info {
+    padding: 22px;
+}
+
+.menu-category {
+    color: #956b4d;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.menu-info h3 {
+    font-size: 19px;
+    margin: 9px 0;
+    color: #211a16;
+}
+
+.menu-description {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* PRICE AND BUTTON */
+
+.menu-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.price {
+    font-size: 17px;
+    font-weight: bold;
+    color: #593a29;
+}
+
+.btn-order {
+    background: #593a29;
+    color: white;
+    border: none;
+    padding: 11px 19px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-order:hover {
+    background: #382419;
+}
+
+/* EMPTY MENU */
+
+.empty-menu {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    color: #777;
+}
+
+/* FOOTER */
+
+footer {
+    background: #171717;
+    color: #c9c9c9;
+    padding: 25px;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 70px;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 900px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 17px 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .container {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-image {
+        height: 180px;
+    }
+}
+
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .container {
+        padding: 30px 5%;
+    }
+}
+button.btn-order {
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.menu-bottom form {
+    margin: 0;
+}

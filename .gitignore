@@ -1,0 +1,14 @@
+# Konfigurasi database lokal
+config/database.php
+
+# File sementara
+*.log
+.DS_Store
+Thumbs.db
+
+# File editor
+.vscode/
+
+# File upload lokal
+assets/uploads/*
+!assets/uploads/.gitkeep
